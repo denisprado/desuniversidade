@@ -1,0 +1,22 @@
+# Dados brutos nominais (nunca subir para o GitHub)
+data/raw/
+*.csv
+
+# Permitir explicitamente a base anonimizada para deploy no Streamlit Cloud
+!data/processed/
+!data/processed/salarios_limpos.parquet
+
+# Ambientes virtuais e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Sistema operacional e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
