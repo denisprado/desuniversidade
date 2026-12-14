@@ -1,10 +1,11 @@
 # Dados brutos nominais (nunca subir para o GitHub)
 data/raw/
 *.csv
+*.txt
 
 # Permitir explicitamente a base anonimizada para deploy no Streamlit Cloud
 !data/processed/
-!data/processed/salarios_limpos.parquet
+!data/processed/salarios_cruesp.parquet
 
 # Ambientes virtuais e cache Python
 .venv/
